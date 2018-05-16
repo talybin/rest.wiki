@@ -9,7 +9,7 @@ struct router
 
 | Name | Description |
 | ---- | ----------- |
-| router | Constructor. Construct a router. |
+| [[router\|rest::router::router]] | Constructor. Construct a router. |
 | use  | Mounts the specified middleware function at the specified path: the middleware function is executed when the **base** of the requested path matches path. |
 | all  | This method matches all supported HTTP verbs (GET, PUT, POST, DELETE). This differ from use() method by matching specified uri path completely. |
 | get  | Routes HTTP GET requests to the specified path with the specified callback function. |
