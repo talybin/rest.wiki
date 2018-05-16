@@ -1,12 +1,12 @@
 A HTTP server and root router.
 
 #### *Synopsis*
-Defined in header <[rest/server.hpp](https://github.com/talybin/rest/blob/master/rest/server.hpp)>
+Defined in header <[rest/server.hpp](/talybin/rest/blob/master/rest/server.hpp)>
 ```cpp
 struct server : router
 ```
 #### *Member Functions*
-Inherit all public member functions of [rest::router](https://github.com/talybin/rest/wiki/rest::router) with additional server based functions below
+Inherit all public member functions of [[rest::router|rest::router]] with additional server based functions below
 
 | Name | Description |
 | ---- | ----------- |
