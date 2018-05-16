@@ -1,4 +1,3 @@
-## rest::router
 A complete middleware and routing system.
 
 #### *Synopsis*
