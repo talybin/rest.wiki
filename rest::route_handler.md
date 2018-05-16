@@ -15,4 +15,10 @@ using route_handler = boost::variant<req_resp, req_resp_next, router>;
 ```
 
 #### *Description*
-Route handler contains a one of following signatures: `void(request, response)`, `void(request, response)` or a `router` object. A matching HTTP request will execute route handlers in order they registered in a router.
+Route handler contains a union of following signatures
+```
+void(request, response)
+void(request, response, next)
+router
+```
+A matching HTTP request will execute route handlers in order they registered in a [[rest::router]].
