@@ -1,3 +1,3 @@
 ## Classes
-* [[server|server]]
-* [[router|router]]
+* [[server|rest::server]]
+* [[router|rest::router]]
