@@ -1,7 +1,7 @@
 A complete middleware and routing system.
 
 #### *Synopsis*
-Defined in header <[rest/router.hpp](https://github.com/talybin/rest/blob/master/rest/router.hpp)>
+Defined in header <[rest/router.hpp](/talybin/rest/blob/master/rest/router.hpp)>
 ```cpp
 struct router
 ```
@@ -19,5 +19,5 @@ struct router
 | param | Register handler to be called when matched path contains named parameter. |
 
 #### *Description*
-A router object is an isolated instance of middleware and routes. You can think of it as a “mini-application,” capable only of performing middleware and routing functions. Every [rest::server](https://github.com/talybin/rest/wiki/rest::server) has a built-in router.
+A router object is an isolated instance of middleware and routes. You can think of it as a “mini-application,” capable only of performing middleware and routing functions. Every [[rest::server|rest::server]] has a built-in router.
 A router behaves like middleware itself, so you can use it as an argument to rest::server::use() or as the argument to another router’s use() method.
