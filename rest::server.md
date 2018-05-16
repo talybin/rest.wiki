@@ -6,7 +6,7 @@ Defined in header <[rest/server.hpp](/talybin/rest/blob/master/rest/server.hpp)>
 struct server : router
 ```
 #### *Member Functions*
-Inherit all public member functions of [[rest::router|rest::router]] with additional server based functions below
+Inherit all public member functions of [[rest::router]] with additional server based functions below
 
 | Name | Description |
 | ---- | ----------- |
