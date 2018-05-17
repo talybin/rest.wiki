@@ -21,4 +21,8 @@ router
 A matching HTTP request will execute route handlers in order they registered in a [[rest::router]].
 
 #### *See also*
-[[rest::callback]]
+[[rest::callback]]<br>
+[[rest::request]]<br>
+[[rest::response]]<br>
+[[rest::next]]
+
